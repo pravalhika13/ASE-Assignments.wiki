@@ -1,3 +1,12 @@
+Name: Pravalhika Kampally
+
+Class ID: 22
+
+UMKC mail-id:pkqz7@mail.umkc.edu
+
+Batch number:2
+
+
 # To Install and use Github:
 1. Firstly go to www.github.com and set up respective Username, Email and password to Signup.
 
@@ -48,7 +57,7 @@ In this way we can create as many repositories as we want based on our requireme
 
 2.Confirm the Email.
 
-![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(17).png)
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(21).png?raw=true)
 
 3. Creatly is setup and ready to use.
 
@@ -56,10 +65,73 @@ In this way we can create as many repositories as we want based on our requireme
 
 # Android studio:
 
+Install the ANDROID STUDIO application from the website www.developer.android.com/studio/.
+
+Run the downloaded file and set up.
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/1.png?raw=true)
+
 ![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/screenshot%2022.jpeg)
 
 # To install and use node js:
+Refer the website www.nodejs.org/en/
+Install the current version 10.9.0 and run it.
 
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(45).png?raw=true)
+
+# Ionic Installation : 
+
+Open Command promt and type in the command npm install -g cordova ionic
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(30).png)
+
+# Adding ZENHUB as Chrome Extension:
+
+Open the Website www.zenhub.io/ and get started by entering with respective email id.
+
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(31).png?raw=true)
+Click on the option "Add extension to Chrome or Firefox".
+The Zenhub extension will be added to the chrome which will be displayed on right corner of chrome tab.
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(32).png?raw=true)
+
+# To Install Webstorm:
+
+Dowload the application from website www.jetbrains.com/webstorm/
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(33).png?raw=true)
+
+
+Setup and Install the application
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(34).png?raw=true)
+
+
+After installation you are ready to run the application
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(35).png?raw=true)
+
+# Brackets Installation:
+
+Download the application from the website www.brackets.io/
+
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(40).png?raw=true)
+
+
+Run the application
+
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(44).png?raw=true)
+
+Go to File option which can be seen on the top left corner and click on Extension Manager.
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(42).png?raw=true)
+
+Click on the Install button on the right side for other few extensions.
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ASE%201/documentation/Screenshot%20(41).png?raw=true)
 
 
 
