@@ -48,7 +48,7 @@
 ![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ICP5/Documentation/locationlogic.PNG?raw=true)
 
 ### `Few permissions are given for internet, camera, storage access etc. Project named ICP 5 is created to generate the Google API key. Particular generated key is given under android: value="_ my generated API key_".`
-
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ICP5/Documentation/geo%20api.PNG)
 
 ![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ICP5/Documentation/googlegeoapi.PNG?raw=true)
 
