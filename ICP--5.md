@@ -33,6 +33,14 @@
 ![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ICP5/Documentation/locationwithlatlong_resized%20(2).jpg?raw=true)
 ![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ICP5/Documentation/location%20in%20googlemaps.jpg?raw=true)
 
+> ## `CODE:`
+***
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ICP5/Documentation/geacoder.PNG?raw=true)
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ICP5/Documentation/locationlogic.PNG?raw=true)
+
+![](https://github.com/pravalhika13/ASE-Assignments/blob/master/ICP5/Documentation/googlegeoapi.PNG?raw=true)
 
 
 
